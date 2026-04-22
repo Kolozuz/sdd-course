@@ -1,2 +1,9 @@
-# sdd-course
-Spec-driven Development course, all you need to get started.
+# Spec-Driven Development Course
+
+## Languages
+
+<div>
+  <a href="/modules/en/README.md">English</a>
+  ·
+  <a href="/modules/es/README.md">Español</a>
+</div>
